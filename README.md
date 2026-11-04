@@ -31,6 +31,7 @@ Seeking a **Cooperative Training (Co-op) position** in **Data & Analytics Consul
 | 5 | [SmartOps — System Analysis](05-smartops-system-analysis) | Analysed a hospital's manual IT-request process and designed a digital replacement | UML, prototyping, Trello | Nov 2025 |
 | 6 | [Al Baik — Operations Analysis](06-albaik-operations-analysis) | Analysed a leading Saudi QSR's operations; authored the demand-forecasting section | Business research | Dec 2025 |
 | 7 | [Dawrak — IT Project Plan](07-dawrak-it-project-management) | Project Manager of a 3-member team; planned a SAR 1.4M AI clinic-booking platform through initiating and planning | ProjectLibre, WBS, NPV/ROI | Oct 2026 |
+| 8 | [Bank Marketing EDA](08-bank-marketing-eda-python) | Cleaned data on **11,162 customers**; found students subscribe most (74.72%) and call duration links to subscribing (0.45) | Python, pandas, Matplotlib | Nov 2026 |
 
 Each folder has its own README explaining **the problem, what I did, how I did it, and the result**, plus the original files.
 
