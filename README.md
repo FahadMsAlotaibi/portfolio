@@ -1,7 +1,7 @@
 # Fahad Alotaibi — Data & Business Analysis Portfolio
 
 **Management Information Systems student @ King Saud University** · GPA 4.38 / 5.00 · Expected graduation 2027
-Seeking a **Cooperative Training (Co-op) position** in **Data & Analytics Consulting** or **Business Analysis** — January to June 2027.
+Specialised in **Data Analysis**, **Business Analysis** and **Artificial Intelligence** — from dashboards and exploratory analysis to process redesign and local AI agents.
 
 📧 fahadmsalotaibi@gmail.com · 🔗 [LinkedIn](https://www.linkedin.com/in/fahad-alotaibi-463259a2/)
 
