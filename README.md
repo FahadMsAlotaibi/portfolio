@@ -1,4 +1,4 @@
-# Fahad Alotaibi — Data & Business Analysis Portfolio
+# Fahad Alotaibi — Data Analysis, Business Analysis & AI Portfolio
 
 **Management Information Systems student @ King Saud University** · GPA 4.38 / 5.00 · Expected graduation 2027
 Specialised in **Data Analysis**, **Business Analysis** and **Artificial Intelligence** — from dashboards and exploratory analysis to process redesign and local AI agents.
