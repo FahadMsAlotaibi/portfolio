@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Runtime output
+logs/
+reports/charts_*/
+
+# Secrets
+.streamlit/secrets.toml
+
+# Kept on purpose (do NOT ignore): data/nahdi.db, docs/, docs/screenshots/
+
+# Rebuilt by ingest.py on first run
+vectorstore/

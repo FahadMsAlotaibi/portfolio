@@ -1,0 +1,11 @@
+ollama>=0.6
+streamlit>=1.40
+chromadb>=1.0
+pandas
+numpy
+plotly
+reportlab
+openpyxl
+pypdf
+faker
+matplotlib

@@ -13,6 +13,7 @@ Seeking a **Cooperative Training (Co-op) position** in **Data & Analytics Consul
 |---|---|
 | Data analysis | Python (pandas, NumPy, Matplotlib), Jupyter, Excel, data cleaning, exploratory data analysis (EDA) |
 | Business intelligence | Power BI (DAX measures, KPI cards, interactive slicers, map visuals) |
+| AI & LLMs | Local LLMs (Ollama, Qwen), AI agents with tool calling, multi-agent design, RAG with vector databases (ChromaDB), Streamlit apps |
 | Databases | SQL / MySQL — schema design, joins, aggregations, views, stored procedures, triggers |
 | Business & systems analysis | Requirements gathering, process analysis (as-is / to-be), UML use case diagrams, prototyping, Trello |
 | Project management | Project charter, business case (NPV, ROI, payback), stakeholder register, WBS, scheduling, critical path, ProjectLibre |
@@ -32,6 +33,7 @@ Seeking a **Cooperative Training (Co-op) position** in **Data & Analytics Consul
 | 6 | [Al Baik — Operations Analysis](06-albaik-operations-analysis) | Analysed a leading Saudi QSR's operations; authored the demand-forecasting section | Business research | Dec 2025 |
 | 7 | [Dawrak — IT Project Plan](07-dawrak-it-project-management) | Project Manager of a 3-member team; planned a SAR 1.4M AI clinic-booking platform through initiating and planning | ProjectLibre, WBS, NPV/ROI | Oct 2026 |
 | 8 | [Bank Marketing EDA](08-bank-marketing-eda-python) | Cleaned data on **11,162 customers**; found students subscribe most (74.72%) and call duration links to subscribing (0.45) | Python, pandas, Matplotlib | Nov 2026 |
+| 9 | [Nahdi AI CEO — Local AI Agent](09-nahdi-ai-ceo-local-ai-agent) | Team of 5 built an AI CEO that runs **100% offline**: 11 tools, RAG over company documents, multi-agent board; answered **10/10** test questions in 4–15 s | Python, Ollama, ChromaDB, SQLite, Streamlit | Dec 2026 |
 
 Each folder has its own README explaining **the problem, what I did, how I did it, and the result**, plus the original files.
 
